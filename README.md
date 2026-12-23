@@ -1,5 +1,7 @@
 # AFV-10 · What happens to row −2 when a matrix has only one row?
 
+[Download the replay kit](./AFV-10-Replay.zip). Extract the archive and open the AFV-10 folder before running the commands below.
+
 Eldar Pangani, Ai-Factory.labs · 23 December 2026 · [Read the study](https://ai-factory-labs.com/research/afv-10.html)
 
 Suppose you ask for the second row from the end before you know the size of a matrix. Later you learn it has just one row. An [early change to SymPy](https://github.com/sympy/sympy/commit/bd32811a70c3e02fdcb4fae218b3ccf2e2927430) returned row zero. The [later revision](https://github.com/sympy/sympy/commit/4ba43e1d1565cc190f83333ccabc2eb333ed9267) raised IndexError.
